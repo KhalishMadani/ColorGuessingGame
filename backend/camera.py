@@ -28,7 +28,7 @@ def open_cam():
     global cam, colors, hue_value, sat_value, val_value
 
     if cam is None or not cam.isOpened():
-        cam = cv2.VideoCapture(0)
+        cam = cv2.VideoCapture(1)
 
     ret, frame = cam.read()
     hsv_frame = cv2.cvtColor(frame, cv2.COLOR_BGR2HSV)
